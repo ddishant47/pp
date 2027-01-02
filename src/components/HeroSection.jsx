@@ -7,7 +7,7 @@ const FLOATING_POSTERS = [
     rating: '8.7',
     genre: 'Sci-Fi',
     image:
-      'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=400&q=75',
+      'https://image.tmdb.org/t/p/original/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg',
     position: 'left-2 top-8 lg:left-8 lg:top-12',
     rotate: -8,
     delay: 0,
@@ -17,7 +17,7 @@ const FLOATING_POSTERS = [
     rating: '8.8',
     genre: 'Thriller',
     image:
-      'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=75',
+      'https://image.tmdb.org/t/p/original/zt5kihG59UaOYyGcXnBz3HwQxXl.jpg',
     position: 'right-2 top-10 lg:right-8 lg:top-14',
     rotate: 7,
     delay: 0.4,
@@ -27,7 +27,7 @@ const FLOATING_POSTERS = [
     rating: '8.0',
     genre: 'Romance',
     image:
-      'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=400&q=75',
+      'https://image.tmdb.org/t/p/original/smqPNanj1r019J5kcWB5hQHgtbQ.jpg',
     position: 'left-6 bottom-6 lg:left-16 lg:bottom-8',
     rotate: 5,
     delay: 0.8,
@@ -37,7 +37,7 @@ const FLOATING_POSTERS = [
     rating: '8.5',
     genre: 'Adventure',
     image:
-      'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=400&q=75',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBiA8nccI5VsoGzI3mplYh2G-MFk-4yoDj_hHdb_lrPEethVRbhjdFuCYJ&s=10',
     position: 'right-6 bottom-4 xl:right-12 xl:bottom-6',
     rotate: -6,
     delay: 1.1,

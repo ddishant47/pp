@@ -31,11 +31,7 @@ export const LANGUAGE_OPTIONS = [
   'Any Language',
   'English',
   'Hindi',
-  'Spanish',
-  'Korean',
-  'Japanese',
-  'French',
-  'German',
+  
 ];
 
 export const YEAR_OPTIONS = [
@@ -73,7 +69,7 @@ export const MOCK_MOVIES = [
       'When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.',
     aiReason: 'Matches deep-space exploration, time dilation, and emotional sci-fi stakes.',
     poster:
-      'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80',
+      'https://image.tmdb.org/t/p/original/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg',
     keywords: ['space', 'time travel', 'black hole', 'adventure', 'sci-fi', 'relativity', 'emotional'],
   },
   {
@@ -90,7 +86,7 @@ export const MOCK_MOVIES = [
       'A skilled thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.',
     aiReason: 'Mind-bending layered realities with high-stakes psychological twists.',
     poster:
-      'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80',
+      'https://image.tmdb.org/t/p/original/zt5kihG59UaOYyGcXnBz3HwQxXl.jpg',
     keywords: ['mind-bending', 'dreams', 'parallel', 'twists', 'heist', 'thriller', 'sci-fi'],
   },
   {

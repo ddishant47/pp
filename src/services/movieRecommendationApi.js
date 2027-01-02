@@ -11,15 +11,7 @@ function normalizeLanguage(language) {
   const languageMap = {
     English: 'en',
     Hindi: 'hi',
-    French: 'fr',
-    Spanish: 'es',
-    Japanese: 'ja',
-    Korean: 'ko',
-    German: 'de',
-    Chinese: 'zh',
-    Italian: 'it',
-    Russian: 'ru',
-    Portuguese: 'pt',
+   
   };
 
   if (!language) return '';
